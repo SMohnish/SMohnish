@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Mohnish
-- 👀 I’m a Data scientist and ML enginner
+- 👀 I’m a Dual degree student in Data science and Mechanical. My area of interest is Deep learning, PIML, SciMl, Cyber physical systems.. 
 - 📫 How to reach me ...mohnishs2006@gmail.com
 
 <!---
